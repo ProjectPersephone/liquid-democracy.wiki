@@ -1,7 +1,7 @@
 **US01 - Cadastrar projeto**
 
-Descrição:
-Como um candidato ou organização, desejo criar um projeto para que seja votado.
+Descrição:<br>
+Como um candidato ou organização, desejo criar um projeto para que seja votado.<br>
 
 Critérios de Aceite:
 1. Um projeto pode ser criado por qualquer candidato ou organização.
