@@ -1,0 +1,1 @@
+As User Stories estão disponíveis em Pages.
