@@ -1,8 +1,10 @@
 **US04 - Cadastrar Área**
 
 Descrição:
-Como um eleitor ou organização, desejo criar um projeto para votação.
+Como um candidato ou organização, desejo criar uma área para que projetos possam ser agrupados conforme o assunto/categoria.
 
 Critérios de Aceite:
-1. Um projeto pode ser criado por qualquer eleitor ou organização.
-2. Para um projeto ser criado, deve conter os seguintes dados mínimos: identificação (código. Ex.: 2013/10134), nome, autor, data de criação, descrição e tempo limite para votação.
+1. Dado que uma área pode ser criada por qualquer candidato ou organização, quando for criada então seu autor deve ser identificado.
+2. Dado que uma área deve conter projetos, quando for criada então deve conter pelo menos um projeto.
+3. Dado que uma área trata de um tema definido, quando receber novos projetos então só pode acatar aqueles que digam respeito àquele tema.
+4. Dado que áreas devem ser bem delimitadas em sua abrangência, quando uma nova for criada então seu nome não pode ser semelhante ao de outra já existente.
