@@ -1,4 +1,4 @@
-**US06 - Alterar Área**
+**US08 - Alterar Área**
 
 Descrição:
 Como um eleitor ou organização, desejo alterar um projeto para votação.
