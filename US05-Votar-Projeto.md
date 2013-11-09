@@ -1,8 +1,7 @@
 **US05 - Votar Projeto**
 
-Descrição:
-Como um eleitor ou organização, desejo excluir um projeto para votação.
+Descrição:<br>
+Como um eleitor, desejo votar em um projeto para que seja aprovado ou reprovado.<br>
 
-Critérios de Aceite:
-1. Um projeto só pode ser excluído pelo próprio autor antes da sua votação.
-2. Quando um projeto é excluído, ele é mantido inativo permanentemente.
+Critérios de Aceite:<br>
+1. Dado que um projeto deve ser aprovado ou reprovado, quando for votado então precisa receber um mínimo de votos.
