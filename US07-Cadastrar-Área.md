@@ -1,4 +1,4 @@
-**US05 - Cadastrar Área**
+**US07 - Cadastrar Área**
 
 Descrição:<br>
 Como um candidato ou organização, desejo criar uma área para que projetos possam ser agrupados conforme o assunto/categoria.<br>
