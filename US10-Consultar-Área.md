@@ -1,4 +1,4 @@
-**US08 - Consultar Projeto**
+**US10 - Consultar Área**
 
 Descrição:
 Como um eleitor ou organização, desejo excluir um projeto para votação.
