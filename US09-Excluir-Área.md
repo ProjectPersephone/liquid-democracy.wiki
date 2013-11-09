@@ -1,4 +1,4 @@
-**US07 - Excluir Área**
+**US09 - Excluir Área**
 
 Descrição:
 Como um eleitor ou organização, desejo excluir um projeto para votação.
