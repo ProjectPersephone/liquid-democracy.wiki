@@ -10,38 +10,7 @@ Critérios de Aceite:<br>
 
 
 Segue abaixo os protótipos de tela para a manipulação das informação de Área (setor):
-As informações serão demostradas através de uma tabela, e a partir dos icones posicionados na parte inferior da tela, poderam ser acionadas as açoes de inclusão e atualização das área de referência dos projetos.
+As informações serão demostradas através de uma tabela, e a partir dos icones posicionados na parte inferior da tela Prototipo T1, poderam ser acionadas as açoes de inclusão e atualização das área de referência dos projetos.
 
-Prototipo: T1<br>
-"+------------------------------------------------------------------------------------------------+"<br>
-"|  +-------------------------------------------------------------------------------------------+ |"<br>
-"|  | Código | Designação      |  Descrição                                                     | |"<br>
-"|  |--------+-----------------+----------------------------------------------------------------- |"<br>
-"|  |                                                                                           | |"<br>
-"|  |                                                                                           | |"<br>
-|  |                                                                                           | |<br>
-|  |                                                                                           | |<br>
-|  +-------------------------------------------------------------------------------------------+ |<br>
-|                                                                     -----  -----  -----        |<br>
-|                                                                     | + |  | / |  | ! |        |<br>
-|                                                                     -----  -----  -----        |<br>
-|                                                                                                |<br>
-+------------------------------------------------------------------------------------------------+<br>
-<br>
-Se o botão de inclusão for acionado, uma tela de dialogo será aberta para a digitação da Designação (nome) da área e sua descrição
-Prototipo: T2
-+------------------------------------------------------------------------------------------------+
-|  +-------------------------------------------------------------------------------------------+ |
-|  | Código | Designação      |  Descrição                                                     | |
-|  |--------+-----------------+----------------------------------------------------------------- |
-|  |         +==========================================================+                      | |
-|  |         |  Designação [                                         ]  |                      | |
-|  |         |                                                          |                      | |
-|  |         |  Descrição  [                                         ]  |                      | |
-|  +---------|             [                                         ]  |----------------------+ |
-|            |             [                                         ]  |--  -----  -----        |
-|            |             [                                         ]  | |  | / |  | ! |        |
-|            +==========================================================+--  -----  -----        |
-|                                                                                                |
-+------------------------------------------------------------------------------------------------+
+Se o botão de inclusão for acionado, uma tela de dialogo será aberta para a digitação da Designação (nome) da área e sua descrição conforme o Prototipo T2.
 
