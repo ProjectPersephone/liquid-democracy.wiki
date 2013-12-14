@@ -1,4 +1,4 @@
-**US01 - Cadastrar projeto**
+**US01 - Cadastrar Projeto**
 
 Descrição:<br>
 Como um candidato ou organização, desejo criar um projeto para que seja votado.<br>
