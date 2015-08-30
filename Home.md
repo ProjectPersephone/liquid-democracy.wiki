@@ -1,0 +1,1 @@
+Liquid Democracy is the name given to a form of [delegative democracy](https://en.wikipedia.org/wiki/Delegative_democracy).
